@@ -900,55 +900,84 @@
           </div>
         </article>
 
-        <!-- ClimateSmart -->
+        
+        <!-- ChemLab Virtual -->
         <article class="project">
           <div class="project-media" aria-hidden="true">
             <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
               <defs>
-                <linearGradient id="csSky" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#e3f3ea"/><stop offset="1" stop-color="#fbf6e6"/>
+                <linearGradient id="clWall" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#f4eef8"/><stop offset="1" stop-color="#fbf7ef"/>
+                </linearGradient>
+                <linearGradient id="clUni" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#d50000"/><stop offset="0.3" stop-color="#ff9100"/><stop offset="0.5" stop-color="#2fbf3a"/>
+                  <stop offset="0.75" stop-color="#1e88e5"/><stop offset="1" stop-color="#6a1b9a"/>
                 </linearGradient>
               </defs>
-              <rect width="400" height="250" fill="url(#csSky)"/>
-              <circle cx="318" cy="62" r="36" fill="#f6b73c" opacity="0.22"/>
-              <circle cx="318" cy="62" r="22" fill="#f6b73c"/>
-              <path d="M250 92a14 14 0 0 1 26-6 11 11 0 0 1 18 9h-44z" fill="#fff" opacity="0.9"/>
-              <path d="M0 150Q100 110 200 140T400 128V250H0Z" fill="#a9d79a"/>
-              <path d="M0 175Q120 140 240 168T400 160V250H0Z" fill="#6dbb6a"/>
-              <path d="M0 202Q200 170 400 198V250H0Z" fill="#3f8f4f"/>
-              <g stroke="#2d6e3c" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.85">
-                <path d="M30 250Q120 212 186 189"/><path d="M110 250Q162 214 204 186"/>
-                <path d="M195 250Q208 216 220 185"/><path d="M280 250Q256 214 238 186"/>
-                <path d="M365 250Q306 212 256 189"/>
+              <rect width="400" height="250" fill="url(#clWall)"/>
+              <g stroke="#e9e1ef" stroke-width="1">
+                <path d="M0 40H400M0 80H400M0 120H400M0 160H400M40 0V200M120 0V200M200 0V200M280 0V200M360 0V200"/>
               </g>
-              <!-- location and signal -->
-              <ellipse cx="300" cy="166" rx="16" ry="4" fill="#1f4d2b" opacity="0.3"/>
-              <path d="M300 165c-9-12-14-19-14-26a14 14 0 0 1 28 0c0 7-5 14-14 26z" fill="#c4122f"/>
-              <circle cx="300" cy="139" r="5" fill="#fff"/>
-              <g stroke="#c4122f" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6">
-                <path d="M286 112a20 20 0 0 1 28 0"/><path d="M279 104a30 30 0 0 1 42 0"/>
+              <!-- periodic tile -->
+              <rect x="340" y="16" width="44" height="44" rx="4" fill="#e0177f"/>
+              <text x="345" y="27" font-family="system-ui, sans-serif" font-size="7" font-weight="700" fill="#fff">118</text>
+              <text x="362" y="49" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#fff">Ch</text>
+              <!-- toxic gas puff -->
+              <g fill="#c6e34a" opacity="0.55">
+                <circle cx="290" cy="52" r="13"/><circle cx="304" cy="40" r="11"/><circle cx="279" cy="38" r="9"/><circle cx="296" cy="26" r="8"/>
               </g>
-              <!-- data card -->
-              <rect x="18" y="18" width="150" height="94" rx="10" fill="#fff" opacity="0.94" stroke="#d6e8d8"/>
-              <text x="32" y="40" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#24412c">Field insight</text>
-              <g font-family="system-ui, sans-serif" font-size="10" fill="#5c6f60">
-                <text x="32" y="62">Soil</text><text x="32" y="80">Rain</text><text x="32" y="98">Temp</text>
+              <!-- bench -->
+              <rect y="199" width="400" height="51" fill="#2a2b2e"/>
+              <rect y="197" width="400" height="3" fill="#4a4d54"/>
+              <!-- beaker of copper sulfate -->
+              <path d="M44 150V194Q44 199 50 199H96Q102 199 102 194V150" fill="#ffffff" opacity="0.5"/>
+              <path d="M45 170H101V194Q101 198 96 198H50Q45 198 45 194Z" fill="#1e88e5" opacity="0.85"/>
+              <path d="M44 150V194Q44 199 50 199H96Q102 199 102 194V150M40 150H44M102 150H106" fill="none" stroke="#8d97a8" stroke-width="2"/>
+              <!-- test tube rack -->
+              <rect x="168" y="168" width="70" height="8" rx="2" fill="#b9875a"/>
+              <rect x="172" y="176" width="4" height="23" fill="#9a6a45"/><rect x="230" y="176" width="4" height="23" fill="#9a6a45"/>
+              <g stroke="#8d97a8" stroke-width="1.6">
+                <rect x="177" y="128" width="11" height="56" rx="5.5" fill="#ffffff" fill-opacity="0.6"/>
+                <rect x="198" y="128" width="11" height="56" rx="5.5" fill="#ffffff" fill-opacity="0.6"/>
+                <rect x="219" y="128" width="11" height="56" rx="5.5" fill="#ffffff" fill-opacity="0.6"/>
               </g>
-              <rect x="70" y="56" width="84" height="6" rx="3" fill="#e3efe3"/><rect x="70" y="56" width="56" height="6" rx="3" fill="#3f8f4f"/>
-              <rect x="70" y="74" width="84" height="6" rx="3" fill="#e3efe3"/><rect x="70" y="74" width="66" height="6" rx="3" fill="#4b9ad6"/>
-              <rect x="70" y="92" width="84" height="6" rx="3" fill="#e3efe3"/><rect x="70" y="92" width="40" height="6" rx="3" fill="#f0a43a"/>
+              <path d="M178 160H187V178A4.5 4.5 0 0 1 178 178Z" fill="#ff8a00"/>
+              <path d="M199 156H208V178A4.5 4.5 0 0 1 199 178Z" fill="#fff4b0"/>
+              <path d="M199 170H208V178A4.5 4.5 0 0 1 199 178Z" fill="#ffd400"/>
+              <path d="M220 164H229V178A4.5 4.5 0 0 1 220 178Z" fill="#7b1fa2"/>
+              <!-- conical flask, phenolphthalein pink -->
+              <path d="M278 70V122L242 192Q238 199 246 199H334Q342 199 338 192L302 122V70Z" fill="#ffffff" opacity="0.45"/>
+              <path d="M258.5 160L242 192Q238 199 246 199H334Q342 199 338 192L321.5 160Z" fill="#e0177f" opacity="0.85"/>
+              <ellipse cx="290" cy="160" rx="31.5" ry="3" fill="#f58bc0"/>
+              <path d="M278 70V122L242 192Q238 199 246 199H334Q342 199 338 192L302 122V70M273 70H307" fill="none" stroke="#8d97a8" stroke-width="2.2" stroke-linejoin="round"/>
+              <g fill="#ffffff" opacity="0.8">
+                <circle cx="275" cy="184" r="3"/><circle cx="296" cy="176" r="2.2"/><circle cx="310" cy="188" r="2.6"/><circle cx="288" cy="168" r="1.8"/>
+                <circle cx="290" cy="112" r="2"/><circle cx="286" cy="94" r="1.6"/><circle cx="293" cy="80" r="1.3"/>
+              </g>
+              <!-- lab bench card -->
+              <rect x="18" y="18" width="172" height="98" rx="10" fill="#fff" opacity="0.95" stroke="#e5dcea"/>
+              <text x="32" y="40" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#2a2b2e">Predict, then mix</text>
+              <g font-family="system-ui, sans-serif" font-size="10" fill="#6b6570">
+                <text x="32" y="61">pH</text><text x="32" y="81">Eqn</text><text x="32" y="101">Hood</text>
+              </g>
+              <rect x="66" y="55" width="110" height="7" rx="3.5" fill="url(#clUni)"/>
+              <path d="M152 52l3 4h-6z" fill="#2a2b2e"/>
+              <text x="66" y="82" font-family="ui-monospace, monospace" font-size="10" fill="#2a2b2e">2H<tspan font-size="7" dy="2">2</tspan><tspan dy="-2"> + O</tspan><tspan font-size="7" dy="2">2</tspan><tspan dy="-2"> &#8594; 2H</tspan><tspan font-size="7" dy="2">2</tspan><tspan dy="-2">O</tspan></text>
+              <circle cx="71" cy="98" r="4" fill="#46a758"/>
+              <text x="80" y="101" font-family="system-ui, sans-serif" font-size="10" fill="#2a2b2e">on, gas extracted</text>
             </svg>
           </div>
           <div class="project-body">
-            <div class="project-meta"><span class="num">05</span><span class="sep"></span><span>Dec 2023 to May 2024 (Undergrad Final year project)</span><span class="kind">AI for agriculture</span></div>
-            <h3>ClimateSmart: AI driven Smart Agriculture system</h3>
-            <p class="desc">Provides data-driven farming recommendations based on location and environmental data, helping smallholder farmers decide what and when to plant as the climate shifts around them.</p>
-            <div class="stack"><span>Machine learning</span><span>Environmental data</span><span>Location-aware</span><span>Agriculture</span></div>
-            <a class="project-link" href="https://climatesmart.000webhostapp.com/" target="_blank" rel="noopener">ClimateSmart
+            <div class="project-meta"><span class="num">05</span><span class="sep"></span><span>Dec 2026</span><span class="kind">Science education</span></div>
+            <h3>ChemLab Virtual: a chemistry lab where nothing can actually blow up</h3>
+            <p class="desc">School chemistry practicals were thrilling, overwhelming, and always one wrong bottle away from trouble. ChemLab is the safe version: students weigh, pipette and heat 57 chemicals, predict what forms, then watch every fizz, colour change and explosion play out.</p>
+            <div class="stack"><span>JavaScript</span><span>SVG &amp; Canvas animation</span><span>Web Audio</span><span>Chemistry education</span></div>
+            <a class="project-link" href="https://virtual-chemlab.github.io/" target="_blank" rel="noopener">ChemLab Virtual
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
           </div>
         </article>
+        
 
         <!-- WatchCloud
         <article class="project flip">
